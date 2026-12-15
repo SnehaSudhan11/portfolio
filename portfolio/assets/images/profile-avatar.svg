@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#083344"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="40" y1="40" x2="440" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="150" y1="310" x2="330" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="200" y1="130" x2="280" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3c6a5"/>
+      <stop offset="100%" stop-color="#dfa27b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="circleClip">
+      <circle cx="240" cy="240" r="224"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#circleClip)">
+    <rect width="480" height="480" fill="url(#bgGrad)"/>
+    <circle cx="240" cy="220" r="210" fill="url(#glow)"/>
+
+    <!-- Subtle grid -->
+    <g stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1">
+      <path d="M0 120 H480 M0 200 H480 M0 280 H480 M0 360 H480"/>
+      <path d="M120 0 V480 M200 0 V480 M280 0 V480 M360 0 V480"/>
+    </g>
+
+    <!-- Ambient code elements -->
+    <rect x="44" y="96" width="84" height="28" rx="8" fill="#0f172a" fill-opacity="0.72" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <text x="86" y="115" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="13" font-weight="600">&lt;SS/&gt;</text>
+
+    <rect x="348" y="138" width="90" height="28" rx="8" fill="#0f172a" fill-opacity="0.72" stroke="#06b6d4" stroke-opacity="0.45"/>
+    <text x="393" y="157" text-anchor="middle" fill="#67e8f9" font-family="monospace" font-size="12" font-weight="600">{ UI: 100 }</text>
+
+    <!-- Back Hair -->
+    <path d="M150 206 C142 280 144 360 162 418 L318 418 C336 360 338 280 330 206 C324 134 288 104 240 104 C192 104 156 134 150 206 Z" fill="#0f172a"/>
+
+    <!-- Shoulders / Hoodie -->
+    <path d="M100 480 C106 378 158 334 240 334 C322 334 374 378 380 480 Z" fill="url(#shirtGrad)"/>
+    <path d="M178 340 Q240 388 302 340" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="4" fill="none"/>
+    <!-- Neck -->
+    <rect x="218" y="280" width="44" height="66" rx="20" fill="#dfa27b"/>
+
+    <!-- Head -->
+    <ellipse cx="240" cy="216" rx="64" ry="76" fill="url(#skinGrad)"/>
+
+    <!-- Front / Side Hair Waves -->
+    <path d="M168 214 C166 144 198 110 242 110 C286 110 314 146 312 214 C300 176 280 154 252 152 C226 150 202 166 184 186 C174 196 170 206 168 214 Z" fill="#0f172a"/>
+    <path d="M170 198 C162 246 164 300 176 346" stroke="#1e293b" stroke-width="10" stroke-linecap="round"/>
+    <path d="M310 198 C318 246 316 300 304 346" stroke="#1e293b" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- Glasses -->
+    <rect x="188" y="196" width="42" height="27" rx="9" fill="#0f172a" fill-opacity="0.1" stroke="#38bdf8" stroke-width="3"/>
+    <rect x="250" y="196" width="42" height="27" rx="9" fill="#0f172a" fill-opacity="0.1" stroke="#38bdf8" stroke-width="3"/>
+    <line x1="230" y1="208" x2="250" y2="208" stroke="#38bdf8" stroke-width="3"/>
+
+    <!-- Eyes -->
+    <circle cx="209" cy="210" r="4.5" fill="#0f172a"/>
+    <circle cx="271" cy="210" r="4.5" fill="#0f172a"/>
+    <circle cx="210.5" cy="208.5" r="1.5" fill="#ffffff"/>
+    <circle cx="272.5" cy="208.5" r="1.5" fill="#ffffff"/>
+
+    <!-- Smile -->
+    <path d="M223 251 Q240 265 257 251" stroke="#8c4c32" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+    <!-- Subtle laptop glow at bottom -->
+    <path d="M150 426 L330 426 L348 480 L132 480 Z" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="2"/>
+    <circle cx="240" cy="454" r="7" fill="#38bdf8" fill-opacity="0.7"/>
+  </g>
+
+  <circle cx="240" cy="240" r="224" stroke="url(#ringGrad)" stroke-width="4"/>
+</svg>

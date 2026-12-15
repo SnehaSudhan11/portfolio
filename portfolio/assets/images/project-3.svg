@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#170f2e"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#p3bg)"/>
+  <circle cx="320" cy="190" r="140" fill="#8b5cf6" fill-opacity="0.16"/>
+  <!-- Code Editor Mockup -->
+  <rect x="54" y="40" width="532" height="300" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="54" y="40" width="532" height="32" rx="14" fill="#1e293b"/>
+  <circle cx="78" cy="56" r="5" fill="#f43f5e"/>
+  <circle cx="96" cy="56" r="5" fill="#f59e0b"/>
+  <circle cx="114" cy="56" r="5" fill="#10b981"/>
+  <!-- Code lines -->
+  <rect x="80" y="96" width="110" height="8" rx="4" fill="#c084fc"/>
+  <rect x="200" y="96" width="140" height="8" rx="4" fill="#38bdf8"/>
+  <rect x="102" y="120" width="180" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="102" y="144" width="220" height="8" rx="4" fill="#67e8f9"/>
+  <rect x="124" y="168" width="150" height="8" rx="4" fill="#34d399"/>
+  <rect x="124" y="192" width="190" height="8" rx="4" fill="#818cf8"/>
+  <rect x="102" y="216" width="130" height="8" rx="4" fill="#f472b6"/>
+  <rect x="80" y="240" width="90" height="8" rx="4" fill="#c084fc"/>
+  <!-- Live Preview Panel -->
+  <rect x="372" y="88" width="194" height="232" rx="10" fill="#111827" stroke="#3b82f6" stroke-opacity="0.45"/>
+  <circle cx="469" cy="156" r="34" fill="#3b82f6" fill-opacity="0.22" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="404" y="214" width="130" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="422" y="238" width="94" height="8" rx="4" fill="#64748b"/>
+  <rect x="424" y="268" width="90" height="26" rx="13" fill="#8b5cf6"/>
+</svg>
+

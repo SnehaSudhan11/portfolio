@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sneha Sudhan — Frontend Developer, Web Developer, and Programmer. Explore projects, technical skills, experience, and get in touch." />
+  <meta name="theme-color" content="#f7f0fc" />
+  <title>Sneha Sudhan | Frontend &amp; Web Developer</title>
+
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 Free Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Sneha Sudhan Home">
+        <span class="brand-mark" aria-hidden="true">&lt;SS/&gt;</span>
+        <span class="brand-name">Sneha Sudhan</span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          title="Toggle dark/light theme"
+        >
+          <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn nav-toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for new opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Sneha Sudhan</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Frontend Developer | Web Developer | Programmer
+          </p>
+
+          <p class="hero-typing-line" aria-live="polite">
+            <span class="typing-prefix">Specializing in</span>
+            <span class="typed-role" id="typed-role">Responsive Web Apps</span><span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-description">
+            I design and engineer fast, accessible, and visually refined web experiences
+            using clean code, modern CSS architecture, and purposeful interactions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Work</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a
+              href="assets/resume.pdf"
+              download="Sneha_Sudhan_Resume.pdf"
+              class="btn btn-secondary"
+              id="download-resume-btn"
+            >
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Media Links">
+            <a
+              href="https://github.com/snehasudhan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="GitHub Profile"
+            >
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://linkedin.com/in/snehasudhan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="LinkedIn Profile"
+            >
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href="https://instagram.com/snehasudhan.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="Instagram Profile"
+            >
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="avatar-stage">
+            <div class="avatar-glow" aria-hidden="true"></div>
+            <div class="avatar-frame glass-card">
+              <img
+                src="assets/images/profile-photo.jpg"
+                alt="Photo of Sneha Sudhan, Frontend and Web Developer"
+                width="440"
+                height="440"
+                class="avatar-img"
+              />
+            </div>
+
+            <div class="floating-badge badge-top glass-card" aria-hidden="true">
+              <i class="fa-solid fa-code"></i>
+              <div>
+                <strong>Clean Code</strong>
+                <span>Semantic &amp; Modular</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom glass-card" aria-hidden="true">
+              <i class="fa-solid fa-bolt"></i>
+              <div>
+                <strong>99+ Lighthouse</strong>
+                <span>Performance Focus</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About section">
+        <span class="mouse-icon" aria-hidden="true"></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Turning complex ideas into <span class="gradient-text">intuitive interfaces</span></h2>
+          <p class="section-subtitle">
+            A curious developer blending strong computer science fundamentals with modern UI/UX craftsmanship.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-image-card glass-card">
+              <img
+                src="assets/images/profile-photo.jpg"
+                alt="Photo of Sneha Sudhan"
+                width="380"
+                height="380"
+                loading="lazy"
+              />
+              <div class="about-meta-strip">
+                <div>
+                  <span class="meta-label">Age</span>
+                  <strong>20 Years</strong>
+                </div>
+                <div>
+                  <span class="meta-label">Focus</span>
+                  <strong>Frontend &amp; Web</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal reveal-delay-1">
+            <p class="about-lead">
+              Hello! I'm <strong>Sneha Sudhan</strong>, a 20-year-old B.Tech Information Technology student at
+              Viswajyothi College of Engineering and Technology, passionate about building responsive, accessible, and high-performing web applications.
+            </p>
+            <p class="about-text">
+              My journey started with writing small C and Python programs to solve algorithmic puzzles, and quickly
+              evolved into crafting full user interfaces with HTML5, CSS3, and Vanilla JavaScript. I care deeply
+              about crisp typography, fluid micro-interactions, and maintainable code architecture.
+            </p>
+
+            <div class="about-details-grid">
+              <div class="detail-box glass-card">
+                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                <div>
+                  <h3>Education</h3>
+                  <p>B.Tech in Information Technology — Viswajyothi College of Engineering and Technology.</p>
+                </div>
+              </div>
+              <div class="detail-box glass-card">
+                <i class="fa-solid fa-compass-drafting" aria-hidden="true"></i>
+                <div>
+                  <h3>Career Interests</h3>
+                  <p>Frontend Engineering, Design Systems, Web Performance, and Creative Developer Tooling.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="highlight-cards">
+              <article class="highlight-card glass-card">
+                <div class="highlight-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+                <div class="highlight-value">
+                  <span class="counter" data-target="2">0</span><span>+</span>
+                </div>
+                <p class="highlight-label">Years Experience</p>
+              </article>
+
+              <article class="highlight-card glass-card">
+                <div class="highlight-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>
+                <div class="highlight-value">
+                  <span class="counter" data-target="18">0</span><span>+</span>
+                </div>
+                <p class="highlight-label">Projects Completed</p>
+              </article>
+
+              <article class="highlight-card glass-card">
+                <div class="highlight-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+                <div class="highlight-value">
+                  <span class="counter" data-target="10">0</span><span>+</span>
+                </div>
+                <p class="highlight-label">Core Technologies</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Arsenal</span>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+          <p class="section-subtitle">
+            Core web standards, programming languages, and engineering practices I use to bring products to life.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button type="button" class="filter-btn" data-skill-filter="languages" role="tab" aria-selected="false">Languages</button>
+          <button type="button" class="filter-btn" data-skill-filter="tools" role="tab" aria-selected="false">Tools &amp; Core</button>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-card-head">
+              <div class="skill-icon html-icon"><i class="fa-brands fa-html5" aria-hidden="true"></i></div>
+              <div class="skill-meta">
+                <h3>HTML5</h3>
+                <span>Semantic Markup &amp; SEO</span>
+              </div>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency 95%">
+              <div class="progress-fill" data-progress="95"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-card-head">
+              <div class="skill-icon css-icon"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i></div>
+              <div class="skill-meta">
+                <h3>CSS3</h3>
+                <span>Grid, Flexbox &amp; Animations</span>
+              </div>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency 92%">
+              <div class="progress-fill" data-progress="92"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-card-head">
+              <div class="skill-icon js-icon"><i class="fa-brands fa-js" aria-hidden="true"></i></div>
+              <div class="skill-meta">
+                <h3>JavaScript (ES6+)</h3>
+                <span>DOM, Async &amp; Web APIs</span>
+              </div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency 90%">
+              <div class="progress-fill" data-progress="90"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="languages">
+            <div class="skill-card-head">
+              <div class="skill-icon python-icon"><i class="fa-brands fa-python" aria-hidden="true"></i></div>
+              <div class="skill-meta">
+                <h3>Python</h3>
+                <span>Scripting, Automation &amp; DSA</span>
+              </div>
+              <span class="skill-percent">86%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency 86%">
+              <div class="progress-fill" data-progress="86"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="languages">
+            <div class="skill-card-head">
+              <div class="skill-icon java-icon"><i class="fa-brands fa-java" aria-hidden="true"></i></div>
+              <div class="skill-meta">
+                <h3>Java</h3>
+                <span>OOP &amp; Data Structures</span>
+              </div>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Java proficiency 82%">
+              <div class="progress-fill" data-progress="82"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="languages">
+            <div class="skill-card-head">
+              <div class="skill-icon c-icon"><i class="fa-solid fa-terminal" aria-hidden="true"></i></div>
+              <div class="skill-meta">
+                <h3>C Programming</h3>
+                <span>Memory &amp; Systems Logic</span>
+              </div>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="C programming proficiency 78%">
+              <div class="progress-fill" data-progress="78"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="tools">
+            <div class="skill-card-head">
+              <div class="skill-icon git-icon"><i class="fa-brands fa-git-alt" aria-hidden="true"></i></div>
+              <div class="skill-meta">
+                <h3>Git &amp; GitHub</h3>
+                <span>Version Control &amp; Workflows</span>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Git and GitHub proficiency 88%">
+              <div class="progress-fill" data-progress="88"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-card-head">
+              <div class="skill-icon a11y-icon"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></div>
+              <div class="skill-meta">
+                <h3>Responsive &amp; A11y</h3>
+                <span>WCAG, Mobile-First UI</span>
+              </div>
+              <span class="skill-percent">91%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="91" aria-valuemin="0" aria-valuemax="100" aria-label="Responsive Design and Accessibility proficiency 91%">
+              <div class="progress-fill" data-progress="91"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="tools">
+            <div class="skill-card-head">
+              <div class="skill-icon sql-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
+              <div class="skill-meta">
+                <h3>SQL &amp; Algorithms</h3>
+                <span>Relational Queries &amp; Problem Solving</span>
+              </div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="SQL and Algorithms proficiency 80%">
+              <div class="progress-fill" data-progress="80"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Featured Work</span>
+          <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Real-world web applications, interactive developer tools, and algorithmic utilities built from scratch.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button type="button" class="filter-btn" data-project-filter="web" role="tab" aria-selected="false">Web Apps</button>
+          <button type="button" class="filter-btn" data-project-filter="tools" role="tab" aria-selected="false">Developer Tools</button>
+          <button type="button" class="filter-btn" data-project-filter="systems" role="tab" aria-selected="false">Algorithms &amp; CLI</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal" data-project-category="web">
+            <div class="project-thumb">
+              <img
+                src="assets/images/project-1.svg"
+                alt="FinPulse Analytics Dashboard user interface preview"
+                width="640"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <button type="button" class="btn btn-sm btn-glass project-preview-btn" data-project-id="0">
+                  <i class="fa-solid fa-expand" aria-hidden="true"></i>
+                  <span>Quick View</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">FinPulse Analytics Dashboard</h3>
+              <p class="project-desc">
+                Interactive personal finance &amp; telemetry dashboard with dynamic SVG charts, category filtering, and local storage persistence.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>SVG Charts</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/snehasudhan/finpulse-dashboard" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://snehasudhan.github.io/finpulse-dashboard" target="_blank" rel="noopener noreferrer" class="project-link accent-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal" data-project-category="web">
+            <div class="project-thumb">
+              <img
+                src="assets/images/project-2.svg"
+                alt="FlowBoard Kanban Task Manager preview"
+                width="640"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <button type="button" class="btn btn-sm btn-glass project-preview-btn" data-project-id="1">
+                  <i class="fa-solid fa-expand" aria-hidden="true"></i>
+                  <span>Quick View</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">FlowBoard Kanban Workspace</h3>
+              <p class="project-desc">
+                Zero-dependency drag-and-drop task board supporting keyboard reordering, priority labels, and JSON export/import.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML5 Drag API</li>
+                <li>CSS Grid</li>
+                <li>Vanilla JS</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/snehasudhan/flowboard-kanban" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://snehasudhan.github.io/flowboard-kanban" target="_blank" rel="noopener noreferrer" class="project-link accent-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal" data-project-category="tools">
+            <div class="project-thumb">
+              <img
+                src="assets/images/project-3.svg"
+                alt="GlassCraft CSS & Code Studio preview"
+                width="640"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <button type="button" class="btn btn-sm btn-glass project-preview-btn" data-project-id="2">
+                  <i class="fa-solid fa-expand" aria-hidden="true"></i>
+                  <span>Quick View</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">GlassCraft UI Generator</h3>
+              <p class="project-desc">
+                Real-time CSS glassmorphism &amp; mesh gradient generator with live component preview, contrast checker, and one-click code copy.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Clipboard API</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/snehasudhan/glasscraft-studio" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://snehasudhan.github.io/glasscraft-studio" target="_blank" rel="noopener noreferrer" class="project-link accent-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass-card reveal" data-project-category="web">
+            <div class="project-thumb">
+              <img
+                src="assets/images/project-4.svg"
+                alt="SkyCast Weather & Air Quality App preview"
+                width="640"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <button type="button" class="btn btn-sm btn-glass project-preview-btn" data-project-id="3">
+                  <i class="fa-solid fa-expand" aria-hidden="true"></i>
+                  <span>Quick View</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">SkyCast Telemetry Weather App</h3>
+              <p class="project-desc">
+                Responsive weather intelligence interface featuring 7-day forecasts, UV &amp; AQI metrics, and adaptive atmospheric themes.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS Variables</li>
+                <li>Fetch API</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/snehasudhan/skycast-weather" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://snehasudhan.github.io/skycast-weather" target="_blank" rel="noopener noreferrer" class="project-link accent-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card glass-card reveal" data-project-category="systems">
+            <div class="project-thumb">
+              <img
+                src="assets/images/project-5.svg"
+                alt="AlgoViz Sorting and Graph Visualizer preview"
+                width="640"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <button type="button" class="btn btn-sm btn-glass project-preview-btn" data-project-id="4">
+                  <i class="fa-solid fa-expand" aria-hidden="true"></i>
+                  <span>Quick View</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AlgoViz Path &amp; Sort Visualizer</h3>
+              <p class="project-desc">
+                Step-by-step interactive visualizer for QuickSort, MergeSort, Dijkstra, and A* with adjustable speed and complexity stats.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>JavaScript</li>
+                <li>Canvas / DOM</li>
+                <li>Algorithms</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/snehasudhan/algoviz" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://snehasudhan.github.io/algoviz" target="_blank" rel="noopener noreferrer" class="project-link accent-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card glass-card reveal" data-project-category="tools systems">
+            <div class="project-thumb">
+              <img
+                src="assets/images/project-6.svg"
+                alt="StaticAudit CLI Accessibility Scanner preview"
+                width="640"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <button type="button" class="btn btn-sm btn-glass project-preview-btn" data-project-id="5">
+                  <i class="fa-solid fa-expand" aria-hidden="true"></i>
+                  <span>Quick View</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">StaticAudit CLI Scanner</h3>
+              <p class="project-desc">
+                Lightweight Python CLI tool that audits static HTML/CSS sites for broken links, missing alt attributes, and semantic heading order.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Python</li>
+                <li>CLI</li>
+                <li>HTML Parser</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/snehasudhan/static-audit-cli" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://snehasudhan.github.io/static-audit-cli" target="_blank" rel="noopener noreferrer" class="project-link accent-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & EDUCATION SECTION ==================== -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Journey</span>
+          <h2 class="section-title">Experience &amp; <span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">
+            Academic foundations, hands-on internships, freelance engagements, and key milestones.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-badge work">Internship</span>
+                <span class="timeline-date">Jun 2025 – Sep 2025</span>
+              </div>
+              <h3>Frontend Developer Intern</h3>
+              <p class="timeline-org">NovaCraft Digital Studio • San Francisco, CA</p>
+              <ul class="timeline-list">
+                <li>Built responsive client portal views using semantic HTML5, modern CSS Grid, and modular Vanilla JavaScript.</li>
+                <li>Improved Core Web Vitals and reduced page load latency by 28% through asset optimization and lazy loading.</li>
+                <li>Collaborated with UI/UX designers to implement WCAG 2.1 AA keyboard navigation and accessible modals.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Timeline Item 2 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-badge work">Freelance</span>
+                <span class="timeline-date">Jan 2024 – Present</span>
+              </div>
+              <h3>Web Developer &amp; UI Specialist</h3>
+              <p class="timeline-org">Independent • Remote</p>
+              <ul class="timeline-list">
+                <li>Designed and shipped 6+ custom landing pages and interactive web tools for local startups and creators.</li>
+                <li>Created reusable CSS variable theming systems with seamless dark/light mode support.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Timeline Item 3 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-badge edu">Education</span>
+                <span class="timeline-date">Pursuing</span>
+              </div>
+              <h3>B.Tech in Information Technology</h3>
+              <p class="timeline-org">Viswajyothi College of Engineering and Technology</p>
+              <ul class="timeline-list">
+                <li>Relevant Coursework: Data Structures &amp; Algorithms, Web Technologies, Operating Systems, Database Management Systems, Software Engineering.</li>
+                <li>Active participant in technical workshops, coding challenges, and student developer initiatives.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Timeline Item 4 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-badge achievement">Achievement</span>
+                <span class="timeline-date">2024 – Present</span>
+              </div>
+              <h3>Hackathon Participant &amp; A-Grade Achiever</h3>
+              <p class="timeline-org">Collegiate &amp; Technical Hackathons</p>
+              <ul class="timeline-list">
+                <li>Participated in several hackathons, collaborating in fast-paced teams to design and build responsive web solutions.</li>
+                <li>Earned A Grade recognition across multiple hackathon evaluations for UI/UX execution, clean code, and problem solving.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS & ACHIEVEMENTS ==================== -->
+    <section class="certifications section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Credentials</span>
+          <h2 class="section-title">Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+          <p class="section-subtitle">
+            Verified milestones and continuous learning across frontend engineering and computer science.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+            <div class="cert-body">
+              <span class="cert-year">2025</span>
+              <h3>Meta Front-End Developer Professional Certificate</h3>
+              <p class="cert-org">Meta • Coursera</p>
+              <p class="cert-note">UI/UX principles, responsive layout systems, JavaScript &amp; web accessibility.</p>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon"><i class="fa-brands fa-free-code-camp" aria-hidden="true"></i></div>
+            <div class="cert-body">
+              <span class="cert-year">2024</span>
+              <h3>JavaScript Algorithms &amp; Data Structures</h3>
+              <p class="cert-org">freeCodeCamp</p>
+              <p class="cert-note">300+ hours of algorithmic scripting, functional programming &amp; OOP challenges.</p>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+            <div class="cert-body">
+              <span class="cert-year">2024</span>
+              <h3>CS50x: Introduction to Computer Science</h3>
+              <p class="cert-org">HarvardX</p>
+              <p class="cert-note">Foundational problem solving in C, Python, SQL, and modern web technologies.</p>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-medal" aria-hidden="true"></i></div>
+            <div class="cert-body">
+              <span class="cert-year">2024 – 2025</span>
+              <h3>Hackathon Participation &amp; A-Grade Distinction</h3>
+              <p class="cert-org">Multiple Technical Hackathons</p>
+              <p class="cert-note">Participated in several hackathons and earned A Grade recognition for teamwork, frontend craft, and delivery.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Get In Touch</span>
+          <h2 class="section-title">Let's build something <span class="gradient-text">remarkable</span></h2>
+          <p class="section-subtitle">
+            Have a project idea, internship opportunity, or just want to say hello? Drop a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info reveal">
+            <div class="glass-card contact-info-card">
+              <h3>Connect Directly</h3>
+              <p>
+                I'm currently open to frontend development roles, internships, and collaborative open-source projects.
+                Expect a reply within 24 hours.
+              </p>
+
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <div class="method-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                  <div class="method-details">
+                    <span>Email</span>
+                    <a href="mailto:snehasudhan2006@gmail.com" id="contact-email-link">snehasudhan2006@gmail.com</a>
+                  </div>
+                  <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address" title="Copy email">
+                    <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <a href="https://linkedin.com/in/snehasudhan" target="_blank" rel="noopener noreferrer" class="contact-method interactive-method">
+                  <div class="method-icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></div>
+                  <div class="method-details">
+                    <span>LinkedIn</span>
+                    <strong>linkedin.com/in/snehasudhan</strong>
+                  </div>
+                  <i class="fa-solid fa-arrow-up-right-from-square method-arrow" aria-hidden="true"></i>
+                </a>
+
+                <a href="https://github.com/snehasudhan" target="_blank" rel="noopener noreferrer" class="contact-method interactive-method">
+                  <div class="method-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+                  <div class="method-details">
+                    <span>GitHub</span>
+                    <strong>github.com/snehasudhan</strong>
+                  </div>
+                  <i class="fa-solid fa-arrow-up-right-from-square method-arrow" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </aside>
+
+          <div class="contact-form-wrap reveal reveal-delay-1">
+            <form class="contact-form glass-card" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input type="text" id="name" name="name" placeholder="Jane Doe" required autocomplete="name" />
+                  <small class="form-error" id="name-error" aria-live="polite"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="jane@example.com" required autocomplete="email" />
+                  <small class="form-error" id="email-error" aria-live="polite"></small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Frontend Opportunity / Project Inquiry" required />
+                <small class="form-error" id="subject-error" aria-live="polite"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+                <small class="form-error" id="message-error" aria-live="polite"></small>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary btn-full">
+                  <span>Send Message</span>
+                  <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                </button>
+                <p class="form-note">
+                  <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                  <span>Opens your default mail client securely via <code>mailto:</code> (no backend data stored).</span>
+                </p>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">&lt;SS/&gt;</span>
+          <span class="brand-name">Sneha Sudhan</span>
+        </a>
+        <p>Crafted with semantic HTML5, modern CSS3, and Vanilla JavaScript.</p>
+      </div>
+
+      <div class="footer-socials" aria-label="Footer Social Links">
+        <a href="https://github.com/snehasudhan" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://linkedin.com/in/snehasudhan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="https://instagram.com/snehasudhan.dev" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:snehasudhan2006@gmail.com" aria-label="Email">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; <span id="current-year">2026</span> Sneha Sudhan. All rights reserved.</p>
+        <a href="#home" class="footer-top-link" aria-label="Back to top">
+          <span>Back to Top</span>
+          <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Scroll back to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Project Quick Preview Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card glass-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project preview">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal-media">
+        <img id="modal-img" src="assets/images/project-1.svg" alt="" width="640" height="380" />
+      </div>
+      <div class="modal-body">
+        <span class="modal-category" id="modal-category">Web App</span>
+        <h3 id="modal-title">Project Title</h3>
+        <p id="modal-desc"></p>
+        <ul class="tech-tags" id="modal-tags"></ul>
+        <div class="modal-actions">
+          <a id="modal-github" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <span>View Source</span>
+          </a>
+          <a id="modal-demo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            <span>Live Demo</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+

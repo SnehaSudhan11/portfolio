@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="p1bg" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="p1bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#p1bg)"/>
+  <circle cx="520" cy="70" r="120" fill="#8b5cf6" fill-opacity="0.16"/>
+  <circle cx="110" cy="310" r="110" fill="#06b6d4" fill-opacity="0.14"/>
+  <!-- Browser frame -->
+  <rect x="44" y="34" width="552" height="312" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="44" y="34" width="552" height="34" rx="14" fill="#1e293b"/>
+  <circle cx="68" cy="51" r="5" fill="#f43f5e"/>
+  <circle cx="86" cy="51" r="5" fill="#f59e0b"/>
+  <circle cx="104" cy="51" r="5" fill="#10b981"/>
+  <rect x="200" y="43" width="240" height="16" rx="8" fill="#0f172a"/>
+  <!-- Sidebar -->
+  <rect x="60" y="84" width="110" height="244" rx="10" fill="#111827" stroke="#1e293b"/>
+  <rect x="74" y="102" width="82" height="12" rx="4" fill="#38bdf8" fill-opacity="0.7"/>
+  <rect x="74" y="130" width="66" height="8" rx="4" fill="#475569"/>
+  <rect x="74" y="150" width="74" height="8" rx="4" fill="#475569"/>
+  <rect x="74" y="170" width="58" height="8" rx="4" fill="#475569"/>
+  <!-- KPI cards -->
+  <rect x="186" y="84" width="122" height="72" rx="10" fill="#1e293b" stroke="#334155"/>
+  <rect x="200" y="98" width="50" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="200" y="116" width="76" height="18" rx="4" fill="#38bdf8"/>
+  <rect x="322" y="84" width="122" height="72" rx="10" fill="#1e293b" stroke="#334155"/>
+  <rect x="336" y="98" width="56" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="336" y="116" width="70" height="18" rx="4" fill="#a78bfa"/>
+  <rect x="458" y="84" width="122" height="72" rx="10" fill="#1e293b" stroke="#334155"/>
+  <rect x="472" y="98" width="44" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="472" y="116" width="68" height="18" rx="4" fill="#34d399"/>
+  <!-- Chart area -->
+  <rect x="186" y="170" width="394" height="158" rx="10" fill="#111827" stroke="#1e293b"/>
+  <path d="M210 296 C255 245 290 272 340 220 C390 172 440 232 490 198 C520 178 545 192 560 184" stroke="url(#p1bar)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="340" cy="220" r="5" fill="#38bdf8"/>
+  <circle cx="490" cy="198" r="5" fill="#8b5cf6"/>
+</svg>
+
